@@ -1,0 +1,11 @@
+/home/akiratanaya/robotics/ros_learn/tutorial_ws/build/cpp_sercli/CMakeFiles/uninstall.dir
+/home/akiratanaya/robotics/ros_learn/tutorial_ws/build/cpp_sercli/CMakeFiles/cpp_sercli_uninstall.dir
+/home/akiratanaya/robotics/ros_learn/tutorial_ws/build/cpp_sercli/CMakeFiles/server.dir
+/home/akiratanaya/robotics/ros_learn/tutorial_ws/build/cpp_sercli/CMakeFiles/client.dir
+/home/akiratanaya/robotics/ros_learn/tutorial_ws/build/cpp_sercli/CMakeFiles/test.dir
+/home/akiratanaya/robotics/ros_learn/tutorial_ws/build/cpp_sercli/CMakeFiles/edit_cache.dir
+/home/akiratanaya/robotics/ros_learn/tutorial_ws/build/cpp_sercli/CMakeFiles/rebuild_cache.dir
+/home/akiratanaya/robotics/ros_learn/tutorial_ws/build/cpp_sercli/CMakeFiles/list_install_components.dir
+/home/akiratanaya/robotics/ros_learn/tutorial_ws/build/cpp_sercli/CMakeFiles/install.dir
+/home/akiratanaya/robotics/ros_learn/tutorial_ws/build/cpp_sercli/CMakeFiles/install/local.dir
+/home/akiratanaya/robotics/ros_learn/tutorial_ws/build/cpp_sercli/CMakeFiles/install/strip.dir

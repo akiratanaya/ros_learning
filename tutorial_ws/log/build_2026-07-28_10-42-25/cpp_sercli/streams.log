@@ -1,0 +1,60 @@
+[0.015s] Invoking command in '/home/akiratanaya/robotics/ros_learn/tutorial_ws/build/cpp_sercli': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ /usr/bin/cmake /home/akiratanaya/robotics/ros_learn/tutorial_ws/src/tutorial_package/cpp_sercli -DCMAKE_INSTALL_PREFIX=/home/akiratanaya/robotics/ros_learn/tutorial_ws/install/cpp_sercli
+[0.085s] -- The C compiler identification is GNU 13.3.0
+[0.153s] -- The CXX compiler identification is GNU 13.3.0
+[0.171s] -- Detecting C compiler ABI info
+[0.269s] -- Detecting C compiler ABI info - done
+[0.281s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.282s] -- Detecting C compile features
+[0.282s] -- Detecting C compile features - done
+[0.292s] -- Detecting CXX compiler ABI info
+[0.445s] -- Detecting CXX compiler ABI info - done
+[0.458s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.459s] -- Detecting CXX compile features
+[0.459s] -- Detecting CXX compile features - done
+[0.465s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.663s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.838s] -- Found rclcpp: 28.1.21 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.897s] -- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.917s] -- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.951s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.987s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.100s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.105s] -- Found rmw_fastrtps_cpp: 8.4.4 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.222s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[1.246s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[1.275s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.413s] -- Found example_interfaces: 0.12.1 (/opt/ros/jazzy/share/example_interfaces/cmake)
+[1.659s] -- Configuring done (1.6s)
+[1.717s] -- Generating done (0.0s)
+[1.730s] -- Build files have been written to: /home/akiratanaya/robotics/ros_learn/tutorial_ws/build/cpp_sercli
+[1.749s] Invoked command in '/home/akiratanaya/robotics/ros_learn/tutorial_ws/build/cpp_sercli' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ /usr/bin/cmake /home/akiratanaya/robotics/ros_learn/tutorial_ws/src/tutorial_package/cpp_sercli -DCMAKE_INSTALL_PREFIX=/home/akiratanaya/robotics/ros_learn/tutorial_ws/install/cpp_sercli
+[1.751s] Invoking command in '/home/akiratanaya/robotics/ros_learn/tutorial_ws/build/cpp_sercli': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ /usr/bin/cmake --build /home/akiratanaya/robotics/ros_learn/tutorial_ws/build/cpp_sercli -- -j8 -l8
+[1.856s] [ 25%] [32mBuilding CXX object CMakeFiles/server.dir/src/add_two_ints_server.cpp.o[0m
+[1.858s] [ 50%] [32mBuilding CXX object CMakeFiles/client.dir/src/add_two_ints_client.cpp.o[0m
+[9.206s] [ 75%] [32m[1mLinking CXX executable client[0m
+[9.799s] [ 75%] Built target client
+[9.888s] [100%] [32m[1mLinking CXX executable server[0m
+[10.693s] [100%] Built target server
+[10.739s] Invoked command in '/home/akiratanaya/robotics/ros_learn/tutorial_ws/build/cpp_sercli' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ /usr/bin/cmake --build /home/akiratanaya/robotics/ros_learn/tutorial_ws/build/cpp_sercli -- -j8 -l8
+[10.740s] Invoking command in '/home/akiratanaya/robotics/ros_learn/tutorial_ws/build/cpp_sercli': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ /usr/bin/cmake --install /home/akiratanaya/robotics/ros_learn/tutorial_ws/build/cpp_sercli
+[10.780s] -- Install configuration: ""
+[10.782s] -- Installing: /home/akiratanaya/robotics/ros_learn/tutorial_ws/install/cpp_sercli/lib/cpp_sercli/server
+[10.788s] -- Set non-toolchain portion of runtime path of "/home/akiratanaya/robotics/ros_learn/tutorial_ws/install/cpp_sercli/lib/cpp_sercli/server" to ""
+[10.788s] -- Installing: /home/akiratanaya/robotics/ros_learn/tutorial_ws/install/cpp_sercli/lib/cpp_sercli/client
+[10.789s] -- Set non-toolchain portion of runtime path of "/home/akiratanaya/robotics/ros_learn/tutorial_ws/install/cpp_sercli/lib/cpp_sercli/client" to ""
+[10.790s] -- Installing: /home/akiratanaya/robotics/ros_learn/tutorial_ws/install/cpp_sercli/share/ament_index/resource_index/package_run_dependencies/cpp_sercli
+[10.797s] -- Installing: /home/akiratanaya/robotics/ros_learn/tutorial_ws/install/cpp_sercli/share/ament_index/resource_index/parent_prefix_path/cpp_sercli
+[10.798s] -- Installing: /home/akiratanaya/robotics/ros_learn/tutorial_ws/install/cpp_sercli/share/cpp_sercli/environment/ament_prefix_path.sh
+[10.798s] -- Installing: /home/akiratanaya/robotics/ros_learn/tutorial_ws/install/cpp_sercli/share/cpp_sercli/environment/ament_prefix_path.dsv
+[10.798s] -- Installing: /home/akiratanaya/robotics/ros_learn/tutorial_ws/install/cpp_sercli/share/cpp_sercli/environment/path.sh
+[10.799s] -- Installing: /home/akiratanaya/robotics/ros_learn/tutorial_ws/install/cpp_sercli/share/cpp_sercli/environment/path.dsv
+[10.804s] -- Installing: /home/akiratanaya/robotics/ros_learn/tutorial_ws/install/cpp_sercli/share/cpp_sercli/local_setup.bash
+[10.804s] -- Installing: /home/akiratanaya/robotics/ros_learn/tutorial_ws/install/cpp_sercli/share/cpp_sercli/local_setup.sh
+[10.808s] -- Installing: /home/akiratanaya/robotics/ros_learn/tutorial_ws/install/cpp_sercli/share/cpp_sercli/local_setup.zsh
+[10.808s] -- Installing: /home/akiratanaya/robotics/ros_learn/tutorial_ws/install/cpp_sercli/share/cpp_sercli/local_setup.dsv
+[10.808s] -- Installing: /home/akiratanaya/robotics/ros_learn/tutorial_ws/install/cpp_sercli/share/cpp_sercli/package.dsv
+[10.810s] -- Installing: /home/akiratanaya/robotics/ros_learn/tutorial_ws/install/cpp_sercli/share/ament_index/resource_index/packages/cpp_sercli
+[10.810s] -- Installing: /home/akiratanaya/robotics/ros_learn/tutorial_ws/install/cpp_sercli/share/cpp_sercli/cmake/cpp_sercliConfig.cmake
+[10.810s] -- Installing: /home/akiratanaya/robotics/ros_learn/tutorial_ws/install/cpp_sercli/share/cpp_sercli/cmake/cpp_sercliConfig-version.cmake
+[10.811s] -- Installing: /home/akiratanaya/robotics/ros_learn/tutorial_ws/install/cpp_sercli/share/cpp_sercli/package.xml
+[10.814s] Invoked command in '/home/akiratanaya/robotics/ros_learn/tutorial_ws/build/cpp_sercli' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ /usr/bin/cmake --install /home/akiratanaya/robotics/ros_learn/tutorial_ws/build/cpp_sercli

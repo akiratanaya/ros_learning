@@ -1,0 +1,37 @@
+[0.013s] Invoking command in '/home/akiratanaya/robotics/ros_learn/tutorial_ws/build/cpp_pubsub': AMENT_PREFIX_PATH=/home/akiratanaya/robotics/ros_learn/tutorial_ws/install/tutorial_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/akiratanaya/robotics/ros_learn/tutorial_ws/install/tutorial_interfaces:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy LD_LIBRARY_PATH=/home/akiratanaya/robotics/ros_learn/tutorial_ws/install/tutorial_interfaces/lib:${LD_LIBRARY_PATH} PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/akiratanaya/robotics/ros_learn/tutorial_ws/install/tutorial_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /home/akiratanaya/robotics/ros_learn/tutorial_ws/src/tutorial_package/cpp_pubsub -DCMAKE_INSTALL_PREFIX=/home/akiratanaya/robotics/ros_learn/tutorial_ws/install/cpp_pubsub
+[0.098s] -- The C compiler identification is GNU 13.3.0
+[0.192s] -- The CXX compiler identification is GNU 13.3.0
+[0.221s] -- Detecting C compiler ABI info
+[0.352s] -- Detecting C compiler ABI info - done
+[0.368s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.368s] -- Detecting C compile features
+[0.370s] -- Detecting C compile features - done
+[0.387s] -- Detecting CXX compiler ABI info
+[0.606s] -- Detecting CXX compiler ABI info - done
+[0.627s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.627s] -- Detecting CXX compile features
+[0.628s] -- Detecting CXX compile features - done
+[0.637s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.904s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.124s] -- Found rclcpp: 28.1.21 (/opt/ros/jazzy/share/rclcpp/cmake)
+[1.227s] -- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.263s] -- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.302s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.344s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.502s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.509s] -- Found rmw_fastrtps_cpp: 8.4.4 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.655s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[1.690s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[1.728s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.889s] -- Found tutorial_interfaces: 0.0.0 (/home/akiratanaya/robotics/ros_learn/tutorial_ws/install/tutorial_interfaces/share/tutorial_interfaces/cmake)
+[2.131s] -- Configuring done (2.1s)
+[2.157s] -- Generating done (0.0s)
+[2.165s] -- Build files have been written to: /home/akiratanaya/robotics/ros_learn/tutorial_ws/build/cpp_pubsub
+[2.177s] Invoked command in '/home/akiratanaya/robotics/ros_learn/tutorial_ws/build/cpp_pubsub' returned '0': AMENT_PREFIX_PATH=/home/akiratanaya/robotics/ros_learn/tutorial_ws/install/tutorial_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/akiratanaya/robotics/ros_learn/tutorial_ws/install/tutorial_interfaces:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy LD_LIBRARY_PATH=/home/akiratanaya/robotics/ros_learn/tutorial_ws/install/tutorial_interfaces/lib:${LD_LIBRARY_PATH} PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/akiratanaya/robotics/ros_learn/tutorial_ws/install/tutorial_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /home/akiratanaya/robotics/ros_learn/tutorial_ws/src/tutorial_package/cpp_pubsub -DCMAKE_INSTALL_PREFIX=/home/akiratanaya/robotics/ros_learn/tutorial_ws/install/cpp_pubsub
+[2.179s] Invoking command in '/home/akiratanaya/robotics/ros_learn/tutorial_ws/build/cpp_pubsub': AMENT_PREFIX_PATH=/home/akiratanaya/robotics/ros_learn/tutorial_ws/install/tutorial_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/akiratanaya/robotics/ros_learn/tutorial_ws/install/tutorial_interfaces:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy LD_LIBRARY_PATH=/home/akiratanaya/robotics/ros_learn/tutorial_ws/install/tutorial_interfaces/lib:${LD_LIBRARY_PATH} PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/akiratanaya/robotics/ros_learn/tutorial_ws/install/tutorial_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/akiratanaya/robotics/ros_learn/tutorial_ws/build/cpp_pubsub -- -j8 -l8
+[2.259s] [ 25%] [32mBuilding CXX object CMakeFiles/talker_pub.dir/src/publisher_lambda_function.cpp.o[0m
+[2.262s] [ 50%] [32mBuilding CXX object CMakeFiles/listener_sub.dir/src/subscriber_lambda_function.cpp.o[0m
+[9.520s] [ 75%] [32m[1mLinking CXX executable talker_pub[0m
+[9.787s] [ 75%] Built target talker_pub
+[13.231s] [100%] [32m[1mLinking CXX executable listener_sub[0m
+[13.592s] [100%] Built target listener_sub

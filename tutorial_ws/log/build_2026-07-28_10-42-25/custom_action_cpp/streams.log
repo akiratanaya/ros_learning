@@ -1,0 +1,54 @@
+[0.016s] Invoking command in '/home/akiratanaya/robotics/ros_learn/tutorial_ws/build/custom_action_cpp': AMENT_PREFIX_PATH=/home/akiratanaya/robotics/ros_learn/tutorial_ws/install/custom_action_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/akiratanaya/robotics/ros_learn/tutorial_ws/install/custom_action_interfaces:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy LD_LIBRARY_PATH=/home/akiratanaya/robotics/ros_learn/tutorial_ws/install/custom_action_interfaces/lib:${LD_LIBRARY_PATH} PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/akiratanaya/robotics/ros_learn/tutorial_ws/install/custom_action_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /home/akiratanaya/robotics/ros_learn/tutorial_ws/src/tutorial_package/custom_action_cpp -DCMAKE_INSTALL_PREFIX=/home/akiratanaya/robotics/ros_learn/tutorial_ws/install/custom_action_cpp
+[0.096s] -- The C compiler identification is GNU 13.3.0
+[0.185s] -- The CXX compiler identification is GNU 13.3.0
+[0.209s] -- Detecting C compiler ABI info
+[0.338s] -- Detecting C compiler ABI info - done
+[0.356s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.356s] -- Detecting C compile features
+[0.357s] -- Detecting C compile features - done
+[0.370s] -- Detecting CXX compiler ABI info
+[0.512s] -- Detecting CXX compiler ABI info - done
+[0.527s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.528s] -- Detecting CXX compile features
+[0.529s] -- Detecting CXX compile features - done
+[0.535s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.767s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.960s] -- Found custom_action_interfaces: 0.0.0 (/home/akiratanaya/robotics/ros_learn/tutorial_ws/install/custom_action_interfaces/share/custom_action_interfaces/cmake)
+[1.051s] -- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.081s] -- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.115s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.153s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.312s] -- Found rclcpp: 28.1.21 (/opt/ros/jazzy/share/rclcpp/cmake)
+[1.446s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.454s] -- Found rmw_fastrtps_cpp: 8.4.4 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.612s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[1.664s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[1.716s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.878s] -- Found rclcpp_action: 28.1.21 (/opt/ros/jazzy/share/rclcpp_action/cmake)
+[1.905s] -- Found rclcpp_components: 28.1.21 (/opt/ros/jazzy/share/rclcpp_components/cmake)
+[1.992s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[2.187s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[2.187s] -- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/akiratanaya/robotics/ros_learn/tutorial_ws/src/tutorial_package/custom_action_cpp/include>
+[2.188s] -- Configured cppcheck exclude dirs and/or files: 
+[2.189s] -- Added test 'lint_cmake' to check CMake code style
+[2.191s] -- Added test 'uncrustify' to check C / C++ code style
+[2.191s] -- Configured uncrustify additional arguments: 
+[2.193s] -- Added test 'xmllint' to check XML markup files
+[2.196s] -- Configuring done (2.2s)
+[2.224s] -- Generating done (0.0s)
+[2.233s] -- Build files have been written to: /home/akiratanaya/robotics/ros_learn/tutorial_ws/build/custom_action_cpp
+[2.247s] Invoked command in '/home/akiratanaya/robotics/ros_learn/tutorial_ws/build/custom_action_cpp' returned '0': AMENT_PREFIX_PATH=/home/akiratanaya/robotics/ros_learn/tutorial_ws/install/custom_action_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/akiratanaya/robotics/ros_learn/tutorial_ws/install/custom_action_interfaces:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy LD_LIBRARY_PATH=/home/akiratanaya/robotics/ros_learn/tutorial_ws/install/custom_action_interfaces/lib:${LD_LIBRARY_PATH} PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/akiratanaya/robotics/ros_learn/tutorial_ws/install/custom_action_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /home/akiratanaya/robotics/ros_learn/tutorial_ws/src/tutorial_package/custom_action_cpp -DCMAKE_INSTALL_PREFIX=/home/akiratanaya/robotics/ros_learn/tutorial_ws/install/custom_action_cpp
+[2.250s] Invoking command in '/home/akiratanaya/robotics/ros_learn/tutorial_ws/build/custom_action_cpp': AMENT_PREFIX_PATH=/home/akiratanaya/robotics/ros_learn/tutorial_ws/install/custom_action_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/akiratanaya/robotics/ros_learn/tutorial_ws/install/custom_action_interfaces:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy LD_LIBRARY_PATH=/home/akiratanaya/robotics/ros_learn/tutorial_ws/install/custom_action_interfaces/lib:${LD_LIBRARY_PATH} PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/akiratanaya/robotics/ros_learn/tutorial_ws/install/custom_action_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/akiratanaya/robotics/ros_learn/tutorial_ws/build/custom_action_cpp -- -j8 -l8
+[2.328s] [ 25%] [32mBuilding CXX object CMakeFiles/action_server.dir/src/fibonacci_action_server.cpp.o[0m
+[2.344s] [ 50%] [32mBuilding CXX object CMakeFiles/fibonacci_action_server.dir/rclcpp_components/node_main_fibonacci_action_server.cpp.o[0m
+[2.815s] [01m[K/home/akiratanaya/robotics/ros_learn/tutorial_ws/src/tutorial_package/custom_action_cpp/src/fibonacci_action_server.cpp:10:10:[m[K [01;31m[Kfatal error: [m[Kcustom_action_cpp/visibility_control.hpp: No such file or directory
+[2.816s]    10 | #include [01;31m[K"custom_action_cpp/visibility_control.hpp"[m[K
+[2.816s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[2.816s] compilation terminated.
+[2.831s] gmake[2]: *** [CMakeFiles/action_server.dir/build.make:76: CMakeFiles/action_server.dir/src/fibonacci_action_server.cpp.o] Error 1
+[2.831s] gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/action_server.dir/all] Error 2
+[2.832s] gmake[1]: *** Waiting for unfinished jobs....
+[7.710s] [ 75%] [32m[1mLinking CXX executable fibonacci_action_server[0m
+[7.915s] [ 75%] Built target fibonacci_action_server
+[7.917s] gmake: *** [Makefile:146: all] Error 2
+[7.919s] Invoked command in '/home/akiratanaya/robotics/ros_learn/tutorial_ws/build/custom_action_cpp' returned '2': AMENT_PREFIX_PATH=/home/akiratanaya/robotics/ros_learn/tutorial_ws/install/custom_action_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/akiratanaya/robotics/ros_learn/tutorial_ws/install/custom_action_interfaces:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy LD_LIBRARY_PATH=/home/akiratanaya/robotics/ros_learn/tutorial_ws/install/custom_action_interfaces/lib:${LD_LIBRARY_PATH} PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/akiratanaya/robotics/ros_learn/tutorial_ws/install/custom_action_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/akiratanaya/robotics/ros_learn/tutorial_ws/build/custom_action_cpp -- -j8 -l8

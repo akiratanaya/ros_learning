@@ -1,0 +1,69 @@
+[0.033s] Invoking command in '/home/akiratanaya/robotics/ros_learn/tutorial_ws/build/polygon_plugins': AMENT_PREFIX_PATH=/home/akiratanaya/robotics/ros_learn/tutorial_ws/install/polygon_base:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/akiratanaya/robotics/ros_learn/tutorial_ws/install/polygon_base:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ /usr/bin/cmake /home/akiratanaya/robotics/ros_learn/tutorial_ws/src/tutorial_package/polygon_plugins -DCMAKE_INSTALL_PREFIX=/home/akiratanaya/robotics/ros_learn/tutorial_ws/install/polygon_plugins
+[0.283s] -- The C compiler identification is GNU 13.3.0
+[0.472s] -- The CXX compiler identification is GNU 13.3.0
+[0.512s] -- Detecting C compiler ABI info
+[0.661s] -- Detecting C compiler ABI info - done
+[0.694s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.694s] -- Detecting C compile features
+[0.695s] -- Detecting C compile features - done
+[0.756s] -- Detecting CXX compiler ABI info
+[1.083s] -- Detecting CXX compiler ABI info - done
+[1.106s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.107s] -- Detecting CXX compile features
+[1.108s] -- Detecting CXX compile features - done
+[1.116s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.528s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.798s] -- Found ament_cmake_ros: 0.12.1 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[1.840s] -- Found polygon_base: 0.0.0 (/home/akiratanaya/robotics/ros_learn/tutorial_ws/install/polygon_base/share/polygon_base/cmake)
+[1.858s] -- Found pluginlib: 5.4.5 (/opt/ros/jazzy/share/pluginlib/cmake)
+[2.034s] -- Found TinyXML2 via Config file: /usr/lib/x86_64-linux-gnu/cmake/tinyxml2
+[2.045s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[2.514s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[2.515s] -- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/akiratanaya/robotics/ros_learn/tutorial_ws/src/tutorial_package/polygon_plugins/include>
+[2.515s] -- Configured cppcheck exclude dirs and/or files: 
+[2.518s] -- Added test 'lint_cmake' to check CMake code style
+[2.520s] -- Added test 'uncrustify' to check C / C++ code style
+[2.521s] -- Configured uncrustify additional arguments: 
+[2.523s] -- Added test 'xmllint' to check XML markup files
+[2.532s] -- Configuring done (2.5s)
+[2.547s] -- Generating done (0.0s)
+[2.553s] -- Build files have been written to: /home/akiratanaya/robotics/ros_learn/tutorial_ws/build/polygon_plugins
+[2.573s] Invoked command in '/home/akiratanaya/robotics/ros_learn/tutorial_ws/build/polygon_plugins' returned '0': AMENT_PREFIX_PATH=/home/akiratanaya/robotics/ros_learn/tutorial_ws/install/polygon_base:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/akiratanaya/robotics/ros_learn/tutorial_ws/install/polygon_base:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ /usr/bin/cmake /home/akiratanaya/robotics/ros_learn/tutorial_ws/src/tutorial_package/polygon_plugins -DCMAKE_INSTALL_PREFIX=/home/akiratanaya/robotics/ros_learn/tutorial_ws/install/polygon_plugins
+[2.574s] Invoking command in '/home/akiratanaya/robotics/ros_learn/tutorial_ws/build/polygon_plugins': AMENT_PREFIX_PATH=/home/akiratanaya/robotics/ros_learn/tutorial_ws/install/polygon_base:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/akiratanaya/robotics/ros_learn/tutorial_ws/install/polygon_base:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ /usr/bin/cmake --build /home/akiratanaya/robotics/ros_learn/tutorial_ws/build/polygon_plugins -- -j8 -l8
+[2.785s] [ 50%] [32mBuilding CXX object CMakeFiles/polygon_plugins.dir/src/polygon_plugins.cpp.o[0m
+[5.201s] [100%] [32m[1mLinking CXX shared library libpolygon_plugins.so[0m
+[5.335s] [100%] Built target polygon_plugins
+[5.352s] Invoked command in '/home/akiratanaya/robotics/ros_learn/tutorial_ws/build/polygon_plugins' returned '0': AMENT_PREFIX_PATH=/home/akiratanaya/robotics/ros_learn/tutorial_ws/install/polygon_base:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/akiratanaya/robotics/ros_learn/tutorial_ws/install/polygon_base:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ /usr/bin/cmake --build /home/akiratanaya/robotics/ros_learn/tutorial_ws/build/polygon_plugins -- -j8 -l8
+[5.354s] Invoking command in '/home/akiratanaya/robotics/ros_learn/tutorial_ws/build/polygon_plugins': AMENT_PREFIX_PATH=/home/akiratanaya/robotics/ros_learn/tutorial_ws/install/polygon_base:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/akiratanaya/robotics/ros_learn/tutorial_ws/install/polygon_base:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ /usr/bin/cmake --install /home/akiratanaya/robotics/ros_learn/tutorial_ws/build/polygon_plugins
+[5.365s] -- Install configuration: ""
+[5.366s] -- Installing: /home/akiratanaya/robotics/ros_learn/tutorial_ws/install/polygon_plugins/share/polygon_plugins/plugins.xml
+[5.366s] -- Installing: /home/akiratanaya/robotics/ros_learn/tutorial_ws/install/polygon_plugins/include/polygon_plugins
+[5.366s] -- Installing: /home/akiratanaya/robotics/ros_learn/tutorial_ws/install/polygon_plugins/include/polygon_plugins/polygon_plugins
+[5.367s] -- Installing: /home/akiratanaya/robotics/ros_learn/tutorial_ws/install/polygon_plugins/include/polygon_plugins/polygon_plugins/visibility_control.h
+[5.367s] -- Installing: /home/akiratanaya/robotics/ros_learn/tutorial_ws/install/polygon_plugins/include/polygon_plugins/polygon_plugins/polygon_plugins.hpp
+[5.367s] -- Installing: /home/akiratanaya/robotics/ros_learn/tutorial_ws/install/polygon_plugins/lib/libpolygon_plugins.so
+[5.368s] -- Set non-toolchain portion of runtime path of "/home/akiratanaya/robotics/ros_learn/tutorial_ws/install/polygon_plugins/lib/libpolygon_plugins.so" to ""
+[5.368s] -- Installing: /home/akiratanaya/robotics/ros_learn/tutorial_ws/install/polygon_plugins/share/polygon_plugins/environment/library_path.sh
+[5.368s] -- Installing: /home/akiratanaya/robotics/ros_learn/tutorial_ws/install/polygon_plugins/share/polygon_plugins/environment/library_path.dsv
+[5.369s] -- Installing: /home/akiratanaya/robotics/ros_learn/tutorial_ws/install/polygon_plugins/share/ament_index/resource_index/package_run_dependencies/polygon_plugins
+[5.369s] -- Installing: /home/akiratanaya/robotics/ros_learn/tutorial_ws/install/polygon_plugins/share/ament_index/resource_index/parent_prefix_path/polygon_plugins
+[5.369s] -- Installing: /home/akiratanaya/robotics/ros_learn/tutorial_ws/install/polygon_plugins/share/polygon_plugins/environment/ament_prefix_path.sh
+[5.369s] -- Installing: /home/akiratanaya/robotics/ros_learn/tutorial_ws/install/polygon_plugins/share/polygon_plugins/environment/ament_prefix_path.dsv
+[5.369s] -- Installing: /home/akiratanaya/robotics/ros_learn/tutorial_ws/install/polygon_plugins/share/polygon_plugins/environment/path.sh
+[5.370s] -- Installing: /home/akiratanaya/robotics/ros_learn/tutorial_ws/install/polygon_plugins/share/polygon_plugins/environment/path.dsv
+[5.370s] -- Installing: /home/akiratanaya/robotics/ros_learn/tutorial_ws/install/polygon_plugins/share/polygon_plugins/local_setup.bash
+[5.370s] -- Installing: /home/akiratanaya/robotics/ros_learn/tutorial_ws/install/polygon_plugins/share/polygon_plugins/local_setup.sh
+[5.370s] -- Installing: /home/akiratanaya/robotics/ros_learn/tutorial_ws/install/polygon_plugins/share/polygon_plugins/local_setup.zsh
+[5.371s] -- Installing: /home/akiratanaya/robotics/ros_learn/tutorial_ws/install/polygon_plugins/share/polygon_plugins/local_setup.dsv
+[5.371s] -- Installing: /home/akiratanaya/robotics/ros_learn/tutorial_ws/install/polygon_plugins/share/polygon_plugins/package.dsv
+[5.371s] -- Installing: /home/akiratanaya/robotics/ros_learn/tutorial_ws/install/polygon_plugins/share/ament_index/resource_index/packages/polygon_plugins
+[5.371s] -- Installing: /home/akiratanaya/robotics/ros_learn/tutorial_ws/install/polygon_plugins/share/ament_index/resource_index/polygon_base__pluginlib__plugin/polygon_plugins
+[5.371s] -- Installing: /home/akiratanaya/robotics/ros_learn/tutorial_ws/install/polygon_plugins/share/polygon_plugins/cmake/export_polygon_pluginsExport.cmake
+[5.372s] -- Installing: /home/akiratanaya/robotics/ros_learn/tutorial_ws/install/polygon_plugins/share/polygon_plugins/cmake/export_polygon_pluginsExport-noconfig.cmake
+[5.372s] -- Installing: /home/akiratanaya/robotics/ros_learn/tutorial_ws/install/polygon_plugins/share/polygon_plugins/cmake/ament_cmake_export_include_directories-extras.cmake
+[5.372s] -- Installing: /home/akiratanaya/robotics/ros_learn/tutorial_ws/install/polygon_plugins/share/polygon_plugins/cmake/ament_cmake_export_libraries-extras.cmake
+[5.372s] -- Installing: /home/akiratanaya/robotics/ros_learn/tutorial_ws/install/polygon_plugins/share/polygon_plugins/cmake/ament_cmake_export_targets-extras.cmake
+[5.372s] -- Installing: /home/akiratanaya/robotics/ros_learn/tutorial_ws/install/polygon_plugins/share/polygon_plugins/cmake/polygon_pluginsConfig.cmake
+[5.373s] -- Installing: /home/akiratanaya/robotics/ros_learn/tutorial_ws/install/polygon_plugins/share/polygon_plugins/cmake/polygon_pluginsConfig-version.cmake
+[5.373s] -- Installing: /home/akiratanaya/robotics/ros_learn/tutorial_ws/install/polygon_plugins/share/polygon_plugins/package.xml
+[5.374s] Invoked command in '/home/akiratanaya/robotics/ros_learn/tutorial_ws/build/polygon_plugins' returned '0': AMENT_PREFIX_PATH=/home/akiratanaya/robotics/ros_learn/tutorial_ws/install/polygon_base:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/akiratanaya/robotics/ros_learn/tutorial_ws/install/polygon_base:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ /usr/bin/cmake --install /home/akiratanaya/robotics/ros_learn/tutorial_ws/build/polygon_plugins
